@@ -13,6 +13,8 @@ Fill `aaron1612n-cmd/banana` with as many banana images as possible. Only public
   - iNaturalist: 10,405 research-grade photos of the banana genus Musa, resized to 800px, in `musa-*` species folders.
 - Files are named after their titles (slugified). Camera-code titles fall back to `<topic>-N`. Folders hold at most 900 files, because GitHub truncates listings at 1,000.
 
+- 2026-12-19: added 69,557 real photos (500px, Commons + iNaturalist) via `tools/real-photos/`; repo now ~93,900 images in 277 folders, ~8.3 GB. Branch `main` now holds everything.
+
 ## Decisions made
 - Free licenses only; the user chose this over "anything".
 - Existing file names never change. `organize.py` keeps already-organized paths and only names new files.
