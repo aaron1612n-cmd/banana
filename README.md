@@ -10,3 +10,7 @@ Off-topic images (things that turned up in searches but aren't bananas) and anyt
 Every image is public domain or under a Creative Commons license. Some licenses are NonCommercial (NC) or NoDerivatives (ND), and most require attribution. Check `CREDITS.csv` before you reuse an image.
 
 Sources: [Openverse](https://openverse.org), [Wikimedia Commons](https://commons.wikimedia.org), and [iNaturalist](https://www.inaturalist.org). The `musa-*` folders hold iNaturalist photos of wild and cultivated banana plants, one folder per species (for example `musa-velutina` is the pink banana). Those photos were resized to 800px.
+
+## Real banana photos (second collection)
+
+`real-photos/` describes a separate set of 80,895 photos from Wikimedia Commons and iNaturalist, sorted by subject and ripeness, with credits for every photo in `real-photos/catalog.csv`. The photos are about 11 GB, too big for git, so only the catalog, an overview sheet and the scripts live here. See `real-photos/README.md`.
